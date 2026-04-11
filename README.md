@@ -6,7 +6,7 @@
 
 <h1>🚀 SNR DRILL BOT</h1>
 
-<h1 align="center">🌌 INSPIRED BY CHRIS GAAJU 🚀</h1>
+<h1 align="center">🌌 INSPIRED BY Chris Gaaju ⚡</h1>
 
 <p><b>Powerful Multi-Device WhatsApp Bot</b></p>
 
