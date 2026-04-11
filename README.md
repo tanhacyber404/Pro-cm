@@ -1,4 +1,4 @@
-# 🤖 SNR DRILL BOT MD
+# 🤖 SNRDRILL MD
 
 <div align="center">
 
